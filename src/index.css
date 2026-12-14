@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+.card {
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 28px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.wide {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+.topbar b {
+  flex: 1;
+  font-size: 20px;
+}
+.panel {
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.item {
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  font-size: 16px;
+  min-width: 0;
+}
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #6366f1;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+button.ghost {
+  background: rgba(255, 255, 255, 0.1);
+}
+button.paid {
+  background: #16a34a;
+}
+.link {
+  color: #a5b4fc;
+  cursor: pointer;
+  text-align: center;
+  margin: 0;
+}
+.msg {
+  color: #fca5a5;
+  margin: 0;
+}
+.hint {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 4px 0;
+}
+.center {
+  text-align: center;
+  margin-top: 80px;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+.print-area {
+  background: white;
+  color: #111;
+  padding: 24px;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+.print-area table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+.print-area th,
+.print-area td {
+  text-align: left;
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}
+.watermark {
+  color: #999;
+  font-size: 12px;
+  margin-top: 24px;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+  .no-print {
+    display: none;
+  }
+}
